@@ -71,8 +71,6 @@ I use Codeforces to improve my algorithmic thinking, implementation speed, and p
 * Codeforces: [icecxz](https://codeforces.com/profile/icecxz)
 * Email: aisultan2007q@gmail.com
 
----
 
-Thanks for visiting my profile!
 
 
