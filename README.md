@@ -10,8 +10,8 @@ Currently, I'm building strong fundamentals in **Java, C++, Git, algorithms, and
 ##  About Me
 
 * 🎓 Computer Science student at **Astana IT University**
-* 🌍 Incoming J-1 exchange student at **Lawrence Technological University**
-* 💻 Interested in **Backend Development**, **Software Engineering**, and **Cloud / DevOps basics**
+* 🌍 Completed J-1 exchange student at **Lawrence Technological University**
+* 💻 Interested in **Backend Development**, **Software Engineering** 
 * 🧠 Practicing competitive programming on **Codeforces**
 * 🇬🇧 IELTS: **7.0**
 
